@@ -7,7 +7,7 @@
 
 ![HarborNow](docs/img/night-dark.png)
 
-## 하는 법 · How to play
+## 게임 방법 · How to play
 - 어두운 배는 항구로 **똑바로만** 갑니다. 빛을 받은 배는 바위를 피해 가고, 몇 초 동안 길을 기억합니다. · In the dark a ship sails **straight** for the harbour. A lit ship steers around rocks and remembers the way for a few seconds.
 - 멀리 비추면 빛이 좁아지고 가까이 비추면 넓어집니다. · Reach far and the beam narrows; stay close and it widens.
 - 붉은 느낌표가 뜬 배부터 비추세요. 세 척을 잃으면 끝입니다. · Light the ships with a red mark first. Lose three and the watch is over.
@@ -20,7 +20,7 @@
 | 넓게 · 좁게 / Wider · narrower | 휠 · `S` `W` | LT · RT |
 | 뱃고동 (배가 잠깐 멈춤) / Horn | 왼쪽 클릭 · `Space` | A |
 | 조명탄 / Flare | 오른쪽 클릭 · `F` | X |
-| 멈춤 · 전체 화면 / Pause · full screen | `Esc` · `F11` | Start |
+| 일시 정지 · 전체 화면 / Pause · full screen | `Esc` · `F11` | Start |
 
 ## 방식 · Modes
 - **일곱 밤 · Seven Nights**: 밤마다 새로운 일이 생기고, 끝날 때마다 장비 열두 가지 가운데 셋이 나와 하나를 고릅니다. 지나온 밤은 골라서 다시 할 수 있습니다
