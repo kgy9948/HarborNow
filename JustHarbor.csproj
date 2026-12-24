@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!--
-    HarborNow : 등대로 배를 인도하는 게임 (Direct3D 11 · 합성 소리)
+    JustHarbor : 등대로 배를 인도하는 게임 (Direct3D 11 · 합성 소리)
     .NET Framework 4.8 (Windows 10/11 기본 내장) → 런타임 설치 없이 실행.  빌드: dotnet build -c Release
   -->
   <PropertyGroup>
@@ -9,16 +9,16 @@
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-    <AssemblyName>HarborNow</AssemblyName>
+    <AssemblyName>JustHarbor</AssemblyName>
     <RootNamespace>HarborNow</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>app.ico</ApplicationIcon>
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>false</Prefer32Bit>
-    <Version>1.0.1</Version>
-    <Product>HarborNow</Product>
+    <Version>1.1.0</Version>
+    <Product>JustHarbor</Product>
     <Company>NAMU.LABS</Company>
-    <AssemblyTitle>HarborNow</AssemblyTitle>
+    <AssemblyTitle>JustHarbor</AssemblyTitle>
     <Description>A lighthouse game about guiding ships home</Description>
     <DebugType>none</DebugType>
     <SatelliteResourceLanguages>ko</SatelliteResourceLanguages>

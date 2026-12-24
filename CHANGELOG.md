@@ -1,5 +1,15 @@
 # 바뀐 점 · Changelog
 
+## 1.1.0 (2026-12-25) — 새 이름 JustHarbor (옛 이름 HarborNow) · New name: JustHarbor (formerly HarborNow)
+- **이름이 JustHarbor 로 바뀌었습니다** (옛 이름 HarborNow). 설정과 기록은 그대로 이어집니다. 업데이트하면 바로 가기 이름도 함께 바뀝니다
+- 새 아이콘과 새 시작 애니메이션, 새 포인트 색
+- **업데이트한 뒤 다시 켜기** (설정 › 기타): 끄면 새 버전으로 바꾸기만 하고 게임을 다시 열지 않습니다
+
+---
+- **The game is now called JustHarbor** (formerly HarborNow). Your settings and records carry over, and the shortcuts are renamed when you update
+- New icon, new startup animation and a new accent colour
+- **Reopen after updating** (Settings › Other): when off, it only installs the new version and does not open the game again
+
 ## 1.0.1 (2026-12-23)
 - 메뉴와 설정의 한국어 문구를 자연스럽게 다듬었습니다 (일시 정지, 게임 방법, 게임 종료, 화면 흔들림 줄이기 등)
 

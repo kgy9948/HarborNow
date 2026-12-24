@@ -1,11 +1,13 @@
-# HarborNow
+# JustHarbor
+
+(옛 이름: HarborNow · Formerly HarborNow)
 
 **밤 등대 — 빛을 받은 배만 바위를 봅니다.** 등대 빛을 돌려 어두운 바다의 배를 항구로 데려오는 Windows 게임
 **The Night Lighthouse — only a lit ship can see the rocks.** A Windows game about bringing ships home with a single beam.
 
-**[🌐 웹사이트 · Website](https://kgy9948.github.io/HarborNow/)** · [다운로드 · Download](../../releases/latest)
+**[🌐 웹사이트 · Website](https://kgy9948.github.io/JustHarbor/)** · [다운로드 · Download](../../releases/latest)
 
-![HarborNow](docs/img/night-dark.png)
+![JustHarbor](docs/img/night-dark.png)
 
 ## 게임 방법 · How to play
 - 어두운 배는 항구로 **똑바로만** 갑니다. 빛을 받은 배는 바위를 피해 가고, 몇 초 동안 길을 기억합니다. · In the dark a ship sails **straight** for the harbour. A lit ship steers around rocks and remembers the way for a few seconds.
@@ -34,7 +36,7 @@
 
 ## 빌드와 시험 · Build and test
 ```
-dotnet build HarborNow.csproj -c Release
+dotnet build JustHarbor.csproj -c Release
 bash t.sh            # 규칙 시험 · rule tests
 bash t.sh 9          # + 자동 등대지기로 방식별 9판 · bot soak
 bash go.sh           # 보이지 않는 데스크톱에서 실제 창을 자동 조작 · drive the real window on a hidden desktop
